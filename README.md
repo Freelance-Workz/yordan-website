@@ -44,4 +44,4 @@ materials/incoming/       raw deliveries from the client (not published)
 2. Under Settings → Secrets and variables → Actions → Variables, add `SITE_URL` (`https://<domain>/`) and `BASE_URL` (`/`).
 3. Re-run the deploy workflow.
 
-Open work is tracked in [BACKLOG.md](BACKLOG.md).
+Open work is tracked in [the backlog](docs/reference/backlog.md).

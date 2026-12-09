@@ -1,3 +1,9 @@
+---
+type: reference
+title: Backlog
+updated: 2026-10-23
+---
+
 # Backlog
 
 ## Waiting on the client
